@@ -1,4 +1,4 @@
-# skynetdigital
+# skydynedigital
 
 Static website: `index.html`, `style.css`, `app.js`. No build step.
 

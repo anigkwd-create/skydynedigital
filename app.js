@@ -1,4 +1,4 @@
-// skynetdigital WhatsApp number with country code, digits only (e.g. 91XXXXXXXXXX). Empty = copy/download only.
+// skydynedigital WhatsApp number with country code, digits only (e.g. 91XXXXXXXXXX). Empty = copy/download only.
 const WHATSAPP='';
 const $=s=>document.querySelector(s),dialog=$('dialog'),form=$('form'),service=$('#service'),result=$('#result');
 const offers=[
@@ -15,11 +15,11 @@ service.add(new Option('Multiple services / Unsure'));
 function openBrief(i){service.selectedIndex=i;result.textContent='';dialog.showModal()}
 document.querySelectorAll('[data-start]').forEach(btn=>btn.onclick=()=>openBrief(4));
 $('#close').onclick=()=>dialog.close();
-function brief(){return ['Skynetdigital project brief',form.elements.company.value,service.value,form.elements.goal.value].join('\n')}
+function brief(){return ['Skydynedigital project brief',form.elements.company.value,service.value,form.elements.goal.value].join('\n')}
 form.oninput=()=>result.textContent='';
 if(WHATSAPP){$('#send').textContent='Send on WhatsApp';$('#note').textContent='Opens WhatsApp with your brief ready to send.'}
 form.onsubmit=async e=>{e.preventDefault();if(WHATSAPP){window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(brief()),'_blank','noopener');return}try{await navigator.clipboard.writeText(brief());result.textContent='Brief copied. Paste it into your preferred messaging app.'}catch{result.textContent='Clipboard unavailable. Download your brief instead.'}};
-$('#download').onclick=()=>{if(!form.reportValidity())return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([brief()],{type:'text/plain'}));a.download='skynetdigital-brief.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+$('#download').onclick=()=>{if(!form.reportValidity())return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([brief()],{type:'text/plain'}));a.download='skydynedigital-brief.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
 function toggleMenu(open){$('#nav').classList.toggle('open',open);$('#menu').setAttribute('aria-expanded',open)}
 $('#menu').onclick=()=>toggleMenu(!$('#nav').classList.contains('open'));
 document.addEventListener('click',e=>{if(e.target!==$('#menu'))toggleMenu(false)});
