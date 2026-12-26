@@ -6,3 +6,4 @@ dialog{border:none;border-radius:24px;padding:36px;width:min(94%,510px);color:in
 @media(max-width:360px){.actions,footer.bar{flex-wrap:wrap}.logo{width:120px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:560px){footer.bar{height:auto;padding:28px 0;flex-direction:column;gap:18px}.foot-r{flex-direction:column;justify-content:center}}
+.foot-r .primary{margin-left:0}
