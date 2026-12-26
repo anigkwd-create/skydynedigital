@@ -1,5 +1,5 @@
 // skydynedigital WhatsApp number with country code, digits only (e.g. 91XXXXXXXXXX). Empty = copy/download only.
-const WHATSAPP='';
+const WHATSAPP='918104717008';
 const $=s=>document.querySelector(s),dialog=$('dialog'),form=$('form'),service=$('#service'),result=$('#result');
 const offers=[
 ['Web Design','Responsive websites, Google Business Profile setup, online stores and landing pages with clear paths to enquiry or purchase.','M3 4h26v23H3z M3 10h26M7 7h1m3 0h1 M13 15l-4 4 4 4m6-8 4 4-4 4'],
