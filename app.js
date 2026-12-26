@@ -2,7 +2,7 @@
 const WHATSAPP='';
 const $=s=>document.querySelector(s),dialog=$('dialog'),form=$('form'),service=$('#service'),result=$('#result');
 const offers=[
-['Web Design','Responsive websites, online stores and landing pages with clear paths to enquiry or purchase.','M3 4h26v23H3z M3 10h26M7 7h1m3 0h1 M13 15l-4 4 4 4m6-8 4 4-4 4'],
+['Web Design','Responsive websites, Google Business Profile setup, online stores and landing pages with clear paths to enquiry or purchase.','M3 4h26v23H3z M3 10h26M7 7h1m3 0h1 M13 15l-4 4 4 4m6-8 4 4-4 4'],
 ['Brand Identity','Logos, colour palettes, typography and guidelines that keep your brand consistent across channels.','M5 27l4-17 17 17z M9 10l12-6 7 7-5 12M5 27l9-9 M14 16a2 2 0 1 0 4 0a2 2 0 1 0-4 0'],
 ['Digital Marketing','Search and social ads, creative testing and conversion tracking for leads and sales.','M3 14h7l16-8v20l-16-7H3z M10 14v5M6 19l3 9h5l-3-8 M29 14v4'],
 ['AI Automation','Enquiry routing, customer FAQs and follow-up workflows that reduce repetitive work for your team.','M13 5Q14 16 25 17Q14 18 13 29Q12 18 1 17Q12 16 13 5Z M25 1Q25 7 31 7Q25 7 25 13Q25 7 19 7Q25 7 25 1Z']];
